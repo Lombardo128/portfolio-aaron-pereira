@@ -1,0 +1,66 @@
+[
+  {
+    "period": "Ago 2026 — Oct 2026",
+    "title": "Desarrollador Junior .NET",
+    "place": "DevTech S.A. de C.V. · San Salvador, El Salvador",
+    "points": [
+      "Desarrollo de aplicaciones web y APIs backend en .NET (4.8 a 8.0) y C#.",
+      "Integración Full Stack con React, TypeScript, Node.js y NestJS.",
+      "Cumplimiento oportuno de entregables con comunicación directa y proactiva."
+    ]
+  },
+  {
+    "period": "2019 — presente",
+    "title": "Desarrollador de Software",
+    "place": "Proyecto SPECCTRO El Salvador",
+    "points": [
+      "Desarrollo de páginas web y herramientas de software productivo en Java y C#.",
+      "Programación y lógica de videojuegos en Unity (VS Code y NetBeans).",
+      "Documentación técnica de procesos y planificación de proyectos a largo plazo."
+    ]
+  },
+  {
+    "period": "2022 — 2026",
+    "title": "Teleoperador",
+    "place": "ATENTO S.A. · San Salvador, El Salvador",
+    "points": [
+      "Atención y resolución de incidencias por teléfono, chat y correo bajo estándares de calidad.",
+      "Seguimiento y control de casos con manejo avanzado de Microsoft Office."
+    ]
+  },
+  {
+    "period": "2019 — 2022",
+    "title": "Soporte Técnico",
+    "place": "Grupo MEGASOFT El Salvador",
+    "points": [
+      "Soporte técnico integral de hardware y software para usuarios y clientes corporativos.",
+      "Instalación y administración en Linux, Windows y macOS, más asesoría y venta de software."
+    ]
+  },
+  {
+    "section": "Formación académica",
+    "period": "2023 — presente",
+    "title": "Ingeniería en Sistemas y Computación (3.er año en curso)",
+    "place": "Universidad Tecnológica de El Salvador · San Salvador, El Salvador",
+    "points": [
+      "Formación enfocada en desarrollo de software, sistemas, web y motores."
+    ]
+  },
+  {
+    "section": "Formación académica",
+    "period": "2020 — 2021",
+    "title": "Bachillerato General y Desarrollo Web",
+    "place": "Colegio CIPC · El Salvador",
+    "points": [
+      "Formación en fundamentos de desarrollo web y manejo de plataformas STEM e IoT."
+    ]
+  },
+  {
+    "section": "Formación complementaria",
+    "points": [
+      "Nivel de Inglés B2 — Certificado por Platzi (competencia intermedia profesional).",
+      "Manejo de Plataformas STEM e IoT — Colegio CIPC.",
+      "Nivel avanzado en Excel y herramientas ofimáticas."
+    ]
+  }
+]

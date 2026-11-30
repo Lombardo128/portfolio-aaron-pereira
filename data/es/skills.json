@@ -1,0 +1,35 @@
+[
+  {
+    "group": "frontend",
+    "items": [
+      { "name": "HTML", "level": 100 },
+      { "name": "CSS / Bootstrap", "level": 95 },
+      { "name": "JavaScript", "level": 80 },
+      { "name": "React", "level": 75 },
+      { "name": "TypeScript", "level": 80 }
+    ]
+  },
+  {
+    "group": "backend",
+    "items": [
+      { "name": ".NET", "level": 70 },
+      { "name": "Java", "level": 60 },
+      { "name": "Python", "level": 85 },
+      { "name": "Rust", "level": 50 },
+      { "name": "PHP", "level": 25 }
+    ]
+  },
+  {
+    "group": "herramientas",
+    "items": [
+      { "name": "Git", "level": 75 },
+      { "name": "Linux / Bash", "level": 65 },
+      { "name": "Claude Code", "level": 85 },
+      { "name": "Google Antigravity", "level": 90 },
+      { "name": "Hermes-Agent", "level": 85 },
+      { "name": "Docker", "level": 65 },
+      { "name": "HyperV", "level": 90 },
+      { "name": "PowerShell", "level": 90 }
+    ]
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "name": "Aaron Pereira",
+  "role": "Junior .NET/Python Developer",
+  "location": "El Salvador",
+  "status": "Open to opportunities",
+  "summary": "I am a proactive person with short- and long-term goals and big ambitions in life as a video game, software, systems, engine, and web developer.\nI am 24 years old and study Systems and Computer Engineering (third year) at Universidad Tecnológica de El Salvador.\n\nI enjoy: Learning, frameworks, geek culture, video games, programming, AI-assisted learning, and PC hardware.",
+  "taglines": [
+    "Solving problems",
+    "Building Systems and Engines",
+    "Responsible AI-powered development",
+    "CRUSH SOMETHING",
+    "Specctro Games 2027",
+    "Lombardo128"
+  ],
+  "languages": ["Spanish (native)", "English (B2)"],
+  "contact": [
+    { "label": "github", "value": "github.com/Lombardo128", "url": "https://github.com/Lombardo128" },
+    { "label": "linkedin", "value": "linkedin.com/in/aarón-pereira-261916248", "url": "https://www.linkedin.com/in/aar%C3%B3n-pereira-261916248" },
+    { "label": "email", "value": "aaronpereira128@gmail.com", "url": "mailto:aaronpereira128@gmail.com" }
+  ],
+  "resumes": [
+    { "label": "Download Resume (English)", "file": "assets/Aaron_Pereira_Resume_EN.pdf", "filename": "Aaron_Pereira_Resume_EN.pdf" },
+    { "label": "Download CV (Español)", "file": "assets/Aaron_Pereira_CV_ES.pdf", "filename": "Aaron_Pereira_CV_ES.pdf" }
+  ]
+}

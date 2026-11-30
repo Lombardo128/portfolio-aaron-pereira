@@ -1,0 +1,72 @@
+[
+  {
+    "name": "lucky-freedom-v1.3",
+    "period": "2018 — 2024",
+    "description": "Videojuego hecho en GameMaker 8.1 con el lenguaje GML.",
+    "stack": ["GML", "GameMaker 8.1"],
+    "repo": "",
+    "demo": "https://specctro.itch.io/luckyfreedomgg"
+  },
+  {
+    "name": "specctro-games",
+    "period": "2019 — presente",
+    "description": "Página web donde publico mis proyectos y videojuegos en general, totalmente dedicada a la marca \"Specctro\".",
+    "stack": ["HTML", "CSS (Bootstrap)", "JavaScript", "JSON"],
+    "repo": "",
+    "demo": "https://specctrogamesplus.neocities.org"
+  },
+  {
+    "name": "luckys-n-freedoom",
+    "period": "2024 — presente",
+    "description": "Videojuego hecho en Godot con el lenguaje GDScript (actualmente en prototipo).",
+    "stack": ["GDScript", "Godot"],
+    "repo": "",
+    "demo": ""
+  },
+  {
+    "name": "clawmma-engine",
+    "period": "2026 — presente",
+    "description": "Motor gráfico para videojuegos en 2D y 3D, asistido con inteligencia artificial y utilizando la API Sokol para soporte multiplataforma. Desarrollado en Rust como lenguaje principal y SQLite para bases de datos (temporal).",
+    "stack": ["Rust", "Sokol", "SQLite"],
+    "tools": ["Gemini Carbon 4"],
+    "repo": "",
+    "demo": ""
+  },
+  {
+    "name": "sellin-sellout",
+    "period": "2026",
+    "description": "Sistema ERP para compañías terceras orientado al guardado de información en Excel/CSV (inventario y ventas) para distintas distribuidoras, alimentado por un sistema automático de envíos con servidores SFTP.",
+    "stack": ["TypeScript", ".NET 8.0", "SQL Server", "React", "Tailwind CSS"],
+    "tools": ["Claude Code", "Docker", "Servidor SFTP"],
+    "note": "Propiedad de DevTech S.A. de C.V.",
+    "repo": "",
+    "demo": ""
+  },
+  {
+    "name": "sivarpos",
+    "period": "2026",
+    "description": "Sistema POS compatible con el DTE de El Salvador. Permite crear productos por lotes o por unidad con distintos sistemas métricos, ingresar datos habituales de un comercio salvadoreño e incluye una IA para asistencia general.",
+    "stack": ["JavaScript", "Tailwind CSS", "HTML", ".NET 4.8", "JSON"],
+    "tools": ["Claude Code"],
+    "repo": "",
+    "demo": "https://sivarcom.qd.je"
+  },
+  {
+    "name": "perifonista-inteligente",
+    "period": "2026",
+    "description": "Sistema de perifoneo para publicidad en tiempo real con supresión inteligente cuando hay música en reproducción e IA para asistencia general.",
+    "stack": ["JavaScript", "Tailwind CSS", "HTML", ".NET 4.8"],
+    "tools": ["Claude Code"],
+    "repo": "",
+    "demo": "https://sivarcom.qd.je"
+  },
+  {
+    "name": "sivarlac",
+    "period": "2026",
+    "description": "Sistema POS para lácteos compatible con el DTE de El Salvador. Permite gestionar lotes (fabricación y vencimiento), integra drivers para básculas e impresoras térmicas e incluye una IA para asistencia general.",
+    "stack": [".NET 4.8 (WinForms)", "SQLite"],
+    "tools": ["Hermes-Agent"],
+    "repo": "",
+    "demo": "https://sivarcom.qd.je"
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "period": "Aug 2026 — Oct 2026",
+    "title": "Junior .NET Developer",
+    "place": "DevTech S.A. de C.V. · San Salvador, El Salvador",
+    "points": [
+      "Built web applications and backend APIs in .NET (4.8 to 8.0) and C#.",
+      "Full-stack integration combining React and TypeScript with Node.js and NestJS.",
+      "Delivered project milestones on time through direct, proactive communication."
+    ]
+  },
+  {
+    "period": "2019 — present",
+    "title": "Software Developer",
+    "place": "SPECCTRO Project El Salvador",
+    "points": [
+      "Developed websites and productivity software tools in Java and C#.",
+      "Game programming and logic in Unity using VS Code and NetBeans.",
+      "Technical documentation of workflows and long-term project planning."
+    ]
+  },
+  {
+    "period": "2022 — 2026",
+    "title": "Customer Support Representative",
+    "place": "ATENTO S.A. · San Salvador, El Salvador",
+    "points": [
+      "Resolved user inquiries and incidents via phone, chat, and email under quality standards.",
+      "Tracked and managed cases using advanced Microsoft Office tools."
+    ]
+  },
+  {
+    "period": "2019 — 2022",
+    "title": "Technical Support Specialist",
+    "place": "Grupo MEGASOFT El Salvador",
+    "points": [
+      "Provided end-to-end hardware and software technical support for users and corporate clients.",
+      "Installed and administered Linux, Windows, and macOS, plus software consulting and sales."
+    ]
+  },
+  {
+    "section": "Academic background",
+    "period": "2023 — present",
+    "title": "B.S. in Systems and Computer Engineering (3rd year)",
+    "place": "Universidad Tecnológica de El Salvador · San Salvador, El Salvador",
+    "points": [
+      "Focused on software, systems, web, and engine development."
+    ]
+  },
+  {
+    "section": "Academic background",
+    "period": "2020 — 2021",
+    "title": "General High School Diploma & Web Development",
+    "place": "Colegio CIPC · El Salvador",
+    "points": [
+      "Trained in web development fundamentals and STEM & IoT platforms."
+    ]
+  },
+  {
+    "section": "Additional training",
+    "points": [
+      "English Level B2 — Certified by Platzi (professional intermediate proficiency).",
+      "STEM & IoT Platforms — Colegio CIPC.",
+      "Advanced Microsoft Excel and office productivity tools."
+    ]
+  }
+]

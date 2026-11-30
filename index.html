@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aaron Pereira — Portfolio</title>
+  <meta name="description" content="Portfolio personal de Aaron Pereira con estilo terminal." data-i18n-content="metaDescription">
+  <meta name="author" content="Aaron Pereira">
+  <meta name="theme-color" content="#000000">
+
+  <!-- Cuando publiques la web, cambia SITE_URL por tu dominio (p. ej. https://aaronpereira.dev/)
+       en canonical, og:url y og:image: las redes sociales necesitan URLs absolutas. -->
+  <!-- <link rel="canonical" href="SITE_URL"> -->
+
+  <!-- Vista previa al compartir (LinkedIn, WhatsApp, Discord, X…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Aaron Pereira">
+  <meta property="og:title" content="Aaron Pereira — Portfolio">
+  <meta property="og:description" content="Solving problems · Building Systems and Engines · Responsible AI-powered development.">
+  <meta property="og:image" content="assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="AARON-PEREIRA en una terminal en blanco y negro">
+  <!-- <meta property="og:url" content="SITE_URL"> -->
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Aaron Pereira — Portfolio">
+  <meta name="twitter:description" content="Solving problems · Building Systems and Engines · Responsible AI-powered development.">
+  <meta name="twitter:image" content="assets/og-image.png">
+
+  <!-- Iconos -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <!-- Si ya se vio la intro en esta sesión, se oculta antes de pintar nada -->
+  <script>
+    try { if (sessionStorage.getItem("splashSeen")) document.documentElement.classList.add("no-splash"); } catch (e) {}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <!-- Solo la rejilla y utilidades de Bootstrap (~65 KB menos que el CSS completo) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap-grid.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Pantalla de arranque estilo consola 16-bit (se quita desde js/main.js) -->
+  <div id="splash" class="splash" role="status" aria-label="Cargando portfolio" data-i18n-aria-label="splashLabel">
+    <div class="splash-inner">
+      <div class="splash-logo" data-text="AARON-PEREIRA">AARON-PEREIRA</div>
+      <div class="splash-sub"><span class="dim">&gt; </span>PROCESSING<span class="splash-dots" aria-hidden="true"></span><span class="splash-cursor" aria-hidden="true">▋</span></div>
+    </div>
+    <div class="splash-skip" aria-hidden="true" data-i18n="splashSkip">pulsa cualquier tecla</div>
+  </div>
+
+  <main>
+    <section class="term" aria-label="Terminal del portfolio" data-i18n-aria-label="termLabel">
+      <!-- Barra de título -->
+      <header class="term-bar d-flex align-items-center">
+        <div class="term-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="term-title flex-grow-1 text-center">aaron@portfolio: ~</div>
+        <div class="term-actions d-flex justify-content-end align-items-center">
+          <button id="cmd-toggle" class="term-btn term-cmd-toggle" type="button" aria-expanded="false" aria-controls="prompt-form" aria-label="Mostrar terminal" data-i18n-aria-label="cmdToggle">&gt;_</button>
+          <button id="lang-toggle" class="term-btn term-lang" type="button" aria-label="Switch to English" data-i18n-aria-label="langSwitch">
+            <span data-lang="es">ES</span><span class="dim">/</span><span data-lang="en">EN</span>
+          </button>
+          <button id="theme-toggle" class="term-btn" type="button" aria-label="Invertir colores" data-i18n-aria-label="themeLabel">◐</button>
+        </div>
+      </header>
+
+      <!-- Atajos clicables (para quien no quiera escribir) -->
+      <nav class="term-nav d-flex flex-wrap gap-2" id="quick-nav" aria-label="Comandos rápidos" data-i18n-aria-label="navLabel"></nav>
+
+      <!-- Salida -->
+      <div class="term-body" id="output" role="log" aria-live="polite"></div>
+
+      <!-- Entrada -->
+      <form class="term-input d-flex align-items-center" id="prompt-form" autocomplete="off">
+        <label for="cmd" class="prompt"><span class="p-user">aaron@portfolio</span>:<span class="p-path">~</span>$</label>
+        <input id="cmd" class="flex-grow-1" type="text" spellcheck="false" autocapitalize="off"
+               aria-label="Escribe un comando" placeholder="escribe 'help'"
+               data-i18n-aria-label="inputLabel" data-i18n-placeholder="inputPlaceholder">
+      </form>
+
+      <!-- Pie de página -->
+      <footer class="term-foot" data-i18n="footer">© 2026 Aaron Pereira · Todos los derechos reservados.</footer>
+    </section>
+  </main>
+
+  <!-- Contenido mínimo para buscadores sin JavaScript y navegadores con JS desactivado -->
+  <noscript>
+    <style>.splash, main { display: none !important; }</style>
+    <div class="noscript">
+      <h1>Aaron Pereira — Portfolio</h1>
+      <p>Solving problems · Building Systems and Engines · Responsible AI-powered development.</p>
+      <p>Este portfolio es una terminal interactiva y necesita JavaScript. /
+         This portfolio is an interactive terminal and requires JavaScript.</p>
+    </div>
+  </noscript>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+[
+  {
+    "name": "lucky-freedom-v1.3",
+    "period": "2018 — 2024",
+    "description": "Video game built in GameMaker 8.1 using GML.",
+    "stack": ["GML", "GameMaker 8.1"],
+    "repo": "",
+    "demo": "https://specctro.itch.io/luckyfreedomgg"
+  },
+  {
+    "name": "specctro-games",
+    "period": "2019 — present",
+    "description": "Website where I publish my projects and video games, fully dedicated to the \"Specctro\" brand.",
+    "stack": ["HTML", "CSS (Bootstrap)", "JavaScript", "JSON"],
+    "repo": "",
+    "demo": "https://specctrogamesplus.neocities.org"
+  },
+  {
+    "name": "luckys-n-freedoom",
+    "period": "2024 — present",
+    "description": "Video game built in Godot with GDScript (currently in prototype).",
+    "stack": ["GDScript", "Godot"],
+    "repo": "",
+    "demo": ""
+  },
+  {
+    "name": "clawmma-engine",
+    "period": "2026 — present",
+    "description": "AI-assisted 2D and 3D video game graphics engine using the Sokol API for cross-platform support. Built primarily in Rust with SQLite for databases (temporary).",
+    "stack": ["Rust", "Sokol", "SQLite"],
+    "tools": ["Gemini Carbon 4"],
+    "repo": "",
+    "demo": ""
+  },
+  {
+    "name": "sellin-sellout",
+    "period": "2026",
+    "description": "ERP system for third-party companies focused on Excel/CSV inventory and sales storage across multiple distributors, powered by an automated SFTP server transfer pipeline.",
+    "stack": ["TypeScript", ".NET 8.0", "SQL Server", "React", "Tailwind CSS"],
+    "tools": ["Claude Code", "Docker", "SFTP Server"],
+    "note": "Property of DevTech S.A. de C.V.",
+    "repo": "",
+    "demo": ""
+  },
+  {
+    "name": "sivarpos",
+    "period": "2026",
+    "description": "POS system compatible with El Salvador's DTE e-invoicing. Supports batch or unit product creation across metric systems, standard Salvadoran retail fields, and built-in AI assistance.",
+    "stack": ["JavaScript", "Tailwind CSS", "HTML", ".NET 4.8", "JSON"],
+    "tools": ["Claude Code"],
+    "repo": "",
+    "demo": "https://sivarcom.qd.je"
+  },
+  {
+    "name": "perifonista-inteligente",
+    "period": "2026",
+    "description": "Real-time public announcement advertising system with smart suppression when music is playing and built-in AI assistance.",
+    "stack": ["JavaScript", "Tailwind CSS", "HTML", ".NET 4.8"],
+    "tools": ["Claude Code"],
+    "repo": "",
+    "demo": "https://sivarcom.qd.je"
+  },
+  {
+    "name": "sivarlac",
+    "period": "2026",
+    "description": "Dairy POS system compatible with El Salvador's DTE e-invoicing. Manages batches (manufacturing and expiration dates), includes integrated drivers for scales and thermal printers, and built-in AI assistance.",
+    "stack": [".NET 4.8 (WinForms)", "SQLite"],
+    "tools": ["Hermes-Agent"],
+    "repo": "",
+    "demo": "https://sivarcom.qd.je"
+  }
+]
